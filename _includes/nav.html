@@ -1,0 +1,6 @@
+{% assign url = page.url | default: '/' %}
+<nav class="site-nav">
+  <a href="{{ '/' | relative_url }}"{% if url == '/' or url == '/index.html' %} class="active" aria-current="page"{% endif %}>Home</a>
+  <a href="{{ '/blog/' | relative_url }}"{% if url contains '/blog' %} class="active" aria-current="page"{% endif %}>Blog</a>
+  <a href="{{ '/projects/' | relative_url }}"{% if url contains '/projects' %} class="active" aria-current="page"{% endif %}>Projects</a>
+</nav>

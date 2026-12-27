@@ -1,0 +1,181 @@
+# Courses shown in the "Courses I Took @ UW-Madison" post.
+# To add a course: append an entry under its semester (or add a new semester).
+#   id:     anchor for the table of contents (omit if no review yet)
+#   code / name: shown as "CODE — Name"
+#   image:  optional, path under /assets/img/
+#   review: optional, Markdown; separate paragraphs with a blank line
+
+- semester: Fall 2025
+  id: fall25
+  courses:
+    - code: "CS 300"
+      name: "Programming II"
+      id: cs300
+      image: /assets/img/cs300.jpg
+      review: |
+        CS 300 covers a variety of concepts, ranging from the basics of object-oriented programming and algorithm analysis to data structures like linked lists, stacks, queues, and priority queues. These concepts are important for tackling algorithmic problems, whether on LeetCode or in competitive programming more generally.
+
+        I had Jim Williams as my instructor. Lecture time was split roughly 75% TopHat questions and 25% concept explanation. Since I'd already learned most of the material before, I found myself wishing he'd spend more time explaining concepts — digging into algorithms like insertion and removal for binary search trees, or heapify and percolateUp/percolateDown for priority queues — and moved the TopHat questions to post-lecture exercises instead.
+
+        Outside of lecture, there are weekly programming assignments spanning multiple files and classes, usually implementing a particular data structure in practice. These can be time-consuming, especially when writing robust test cases — it usually took me 4 to 6 hours to finish one.
+    - code: "ECE 210"
+      name: "Introductory Electrical Engineering"
+      id: ece210
+      image: /assets/img/ece210.jpg
+      review: |
+        ECE 210 builds the foundation for hands-on electrical engineering. Most of the content needed is covered in AP Physics C: Electricity and Magnetism, and the rest is building circuits on a breadboard to perform a particular function using an Arduino UNO R3 during the 2-hour weekly lab. Beyond the weekly labs, there's one exam on building circuits from a schematic and a final custom project.
+
+        The most useful skill I picked up was designing my own PCB in EasyEDA and soldering it together.
+
+        My TA, Qingyi Zhou, was really patient and generous with his time during labs — he'd spend a lot of time looking over my circuits to help identify bugs, suggest fixes to try, and explain why something wasn't working.
+    - code: "MATH 234"
+      name: "Calculus: Functions of Several Variables"
+      id: math234
+      image: /assets/img/math234.jpg
+      review: |
+        MATH 234 is the third course in the calculus series — Calculus: Functions of Several Variables. It covers chapters 12 through 16 of Stewart's *Calculus* (9th ed.), across two 75-minute lectures a week for 15 weeks.
+
+        The first three chapters — vector basics, vector functions, partial derivatives, and gradients — are fairly straightforward (chapter 12 is actually covered in the Taiwanese public high school curriculum). Things get trickier starting with chapter 15's multiple integration, which requires understanding the Jacobian and integrating in cylindrical and spherical coordinates in 3D space. Chapter 16, on vector calculus, is even more abstract, and the pace picks up considerably — line integrals, surface integrals, Green's theorem, Stokes' theorem, and the Divergence theorem all require connecting the math to physics concepts and thinking in three dimensions.
+
+        Exams are fair — just work through past exams and the review packets the TAs provide.
+
+        Dr. Matt DeLong is genuinely amazing at teaching, giving vivid intuition for different concepts (he'll literally explain how curl works by dancing at the front of the class). That said, because the course isn't proof-based, some details get glossed over in order to keep the theorems approachable. For anyone who wants to understand the material more thoroughly, I found Dr. Trefor Bazett's Vector Calculus series really helpful.
+    - code: "CS/ECE 252"
+      name: "Introduction to Computer Engineering"
+      id: csece252
+      image: /assets/img/ece252.png
+      review: |
+        CS/ECE 252 covers the basics of computer engineering — different number representations, two's complement, truth tables, and LC-3 instructions (Little Computer 3, a simulation of assembly language). The first few weeks are relatively easy if you've taken AP CSP before. The real focus of the class is the later part, on assembly: how registers communicate with memory at a low level through operate, load, and store instructions, plus things like context save and restore, subroutines, and branches — none of which I'd done before, having only programmed in high-level languages. The concepts themselves are straightforward, but there are subtleties in the wording of problems, so read the descriptions carefully.
+
+        The class is known for its flipped-classroom format, which I don't enjoy that much — I have to carve out my own time to learn the material a week ahead through videos, and actual lecture time is spent on timed, graded exercises covering what those videos taught. Most of the time I can learn the content fine on my own, but when I misunderstand something, I'm still required to finish all the questions in the timed exercise before I can clarify it with an instructor or TA. The graded exercises don't weigh much in the overall grade, but I still prefer learning during lecture and practicing on my own.
+
+- semester: Spring 2026
+  id: spring26
+  courses:
+    - code: "MATH 341"
+      name: "Linear Algebra"
+      id: math341
+      image: /assets/img/math341.png
+      review: |
+        Madison offers several different linear algebra classes, and MATH 341 is the proof-based one. If you didn't take the 375–376 series but still want to learn linear algebra more deeply, this is a good option — just keep in mind the class structure varies a lot by instructor, since it's a small class taught differently by each, with different exams and textbooks.
+
+        I took it with Dr. Williams. She puts a lot of effort into class prep — each lecture comes with a printed copy of lecture notes with blank spaces to fill out, which helped me a lot in understanding definitions and applying abstract ideas. She also sets aside lecture time for small-group activities, which helped the material land a lot better.
+    - code: "ECE 203"
+      name: "Signals, Information, and Computation"
+      id: ece203
+      image: /assets/img/ece203.jpg
+      review: |
+        This is where you learn about the Fourier Transform and the Discrete Transform — ways of turning a signal from the time domain into the frequency domain.
+
+        Like CS/ECE 252, this class is taught in the flipped-classroom format: you watch lectures on your own and do exercises during lecture time. I personally found the videos a little confusing at times, since the professor who recorded them didn't always carefully derive every step needed to arrive at a formula — he'd often just show all the steps at once and briefly go through them, so I had to pause frequently to work through the concept myself.
+    - code: "ECE 315"
+      name: "Introduction to Microelectronics"
+    - code: "ECE 352"
+      name: "Digital System Fundamentals"
+      id: ece352
+      image: /assets/img/ece352.jpg
+      review: |
+        This class is pretty much a continuation of CS/ECE 252 with an identical class structure, just going deeper into everything. And you also get to learn Verilog and HDL!
+    - code: "ECE 353"
+      name: "Introduction to Microprocessor Systems"
+      id: ece353
+      image: /assets/img/ece353.jpg
+      review: |
+        I personally didn't enjoy this class that much — it's designed to be self-taught. I'd spend about 1.5 hours on average before every lecture watching pre-recorded videos about different ways to interact with microcontrollers, and lecture time itself was spent on in-class exercises applying what the videos covered. Exams make up 75% of the grade, so read the online course material very carefully — the exams are online, and you can only answer each question once.
+    - code: "CS 240"
+      name: "Introduction to Discrete Mathematics"
+    - code: "CS 400"
+      name: "Programming III"
+      id: cs400
+      image: /assets/img/cs400.jpg
+      review: |
+        CS 400 covers a mix of tools, data structures, and algorithms — each week pairs one data structure or algorithm with a specific tool. Data structures range through self-balancing trees like red-black trees, AVL trees, and B-trees; algorithms cover the basic graph algorithms (BFS, DFS, Kruskal's and Prim's for MSTs) and linear sorts. Tools covered include Git, Makefiles, and JUnit. Overall, it's a very practical course that bridges basic CS knowledge into upper-level courses, and it'll get you a lot more familiar with working on large-scale software, since projects rely heavily on Git.
+
+        I took Connor's section. He's a very patient, articulate PhD student who's generous about taking questions after class, and he carefully designed his lecture slides to walk through each topic in detail — motivation, definitions, and visualizations, plus occasional TopHat questions to reinforce learning. That's extremely helpful for both learning and review. On top of that, weekly assignments, quizzes, and activities effectively helped me get familiar with the tools and algorithms in practice.
+
+- semester: Summer 2026
+  id: summer26
+  courses:
+    - code: "MATH 431"
+      name: "Introduction to the Theory of Probability"
+      id: math431
+      image: /assets/img/math431.jpg
+      review: |
+        I took this class in the summer session, and I liked the content a lot — it's both very theoretical and practical. It covers all sorts of distributions for random variables, from discrete to continuous (normal, Poisson, exponential, negative binomial, etc.), and it's important to understand how each distribution applies to different situations rather than just memorizing the formulas.
+    - code: "CS 354"
+      name: "Machine Organization and Programming"
+      id: cs354
+      image: /assets/img/cs354.png
+      review: |
+        I think this is the most important foundational CS class — it's a prerequisite for upper-level classes like OS and compilers. I took it in the summer session, and it was pretty fast-paced: within 8 weeks of lecture, we covered both C programming and a lot of low-level concepts, like the memory hierarchy, caching, the heap, and loaders. I kind of regret taking it in the summer, along with my other fast-paced summer classes — I could've spent more time with the material during a regular fall or spring semester. But it does let you get into upper-level classes earlier, so consider taking it as soon as you can!
+    - code: "CS 532"
+      name: "Matrix Methods in Machine Learning"
+      id: cs532
+      image: /assets/img/cs532.jpeg
+      review: |
+        I took this class in the summer session; it's pretty much a linear algebra class with applications to machine learning. It covers several classical machine learning models for most of the class, along with training methods and ways to avoid overfitting through techniques like cross-validation. I enjoyed the last part of the class the most, which teaches how backprop works — essentially the chain rule in disguise.
+
+- semester: Fall 2026
+  id: fall26
+  courses:
+    - code: "ECE 230"
+      name: "Circuit Analysis"
+      id: ece230
+      image: /assets/img/ece230.png
+      review: |
+        This is my first ECE class with lecture-style teaching, and it gave me much deeper insights compared to the flipped version. Each lecture covers a certain topic in detail, with derivations of pretty much all the equations, followed by example problems presented by the professor. I think the class is well-formatted in a way that if you attend every lecture and do every homework problem, you can certainly learn a lot. But the quizzes and exams can be challenging, as they're usually more involved and complicated compared to the in-class examples or homework. That said, I think I'm well prepared for future circuits classes and have definitely learned a lot from this class.
+
+        One of the practical takeaways I learned is to always try to simplify a circuit into some clear representation before solving it. That is, keep in mind that every element that shares the same pair of nodes is in parallel, and every element that has the same current flowing through it is in series — so even when elements aren't exactly side by side, we can still use these definitions to contract the circuit.
+    - code: "CS 544"
+      name: "Introduction to Big Data Systems"
+      id: cs544
+      image: /assets/img/cs544.png
+      review: |
+        I think this class is probably the most practical (system design) and theoretical (internal optimization of systems) CS class at the same time. You get to learn about systems from all kinds of perspectives: the OS (resource management, including network, memory, compute, and storage), clusters (running multiple machines at the same time), and the cloud (running multiple machines somewhere else). We covered a few systems, which can be categorized as:
+
+        - **Storage:** HDFS, Colossus (cloud)
+        - **Distributed analytics:** MapReduce, Spark
+        - **Distributed databases:** BigTable, Cassandra
+        - **Streaming:** Kafka
+
+        There's also a project associated with each system covered in class, where I got to use a lot of Docker and orchestrate my own cluster using containers; SQL is also taught along with Spark.
+
+        Some say there's too much scattered content, but I think if you really try to understand the mental model for each system, there's a great similarity between all of them, as they draw their design principles from one another. A few key takeaways I learned from this class:
+
+        1. Partitioning (by key or by range) and load balancing.
+        2. Building sub-systems as layers when building complex, large-scale systems — like how HDFS uses the local file system on each DataNode.
+        3. Idempotent operations: in the cloud a retry might be needed, so we want to make sure an operation can be applied multiple times with the same result.
+        4. The idea of RDDs (resilient distributed datasets), which allow multiple actions to be recorded as a blueprint and then computed only once, when the result is needed. A blueprint can be something like a pointer to a file, or how to compute a certain value; because of this, the system can optimize (and/or rearrange) how the actual data is computed.
+        5. Caching levels: `MEMORY_ONLY` (stores the objects in RAM, which might be larger but faster to compute), `MEMORY_ONLY_SER` (stores serialized data in RAM, which takes more CPU cycles to compute but is smaller), or `DISK_ONLY` (stores serialized data on disk).
+    - code: "CS 537"
+      name: "Introduction to Operating Systems"
+      id: cs537
+      image: /assets/img/cs537.png
+      review: |
+        This class is usually considered the most rigorous undergrad CS class offered at Madison, on par with CS 577. The content is essential for every software engineer to understand in order to build high-performance software. Especially in the age of AI, I think the most important skill is managing the non-functional aspects of software, since AI agents tend to do really well on well-defined functional features. Non-functional features are also, to me, the hardest part of CS, which is why we still need people with CS knowledge even with powerful AI agents. Namely, these three things:
+
+        1. Concurrency
+        2. Resources (open files, locks, memory, network sockets) and freeing them
+        3. Error handling
+            - abort, handle it ourselves (retry, fall back), or propagate (let our caller deal with it)
+            - make sure resources get freed anyway after failing
+
+        All of these are covered in CS 537, and the course can be boiled down to three pillars: virtualization (page tables, VM, system calls), concurrency (threads, mutexes, locks), and persistence (file system implementation, performance, and distributed systems). The content covered is really wide, spanning 3/4 of the OSTEP book in one semester. Simply attending the lectures might not prepare you for the exams, so make sure to read all the assigned readings in OSTEP along with the lectures.
+
+        In Fall 2026, we used in-person code reviews to grade the course projects, which I think is a great way to assess our understanding of the projects in a world where AI agents can complete most assignments much faster than ever. Personally, I spent 70% of my time understanding the actual project — like how modifying the kernel and the virtual file system work. I'd say most of the projects are more like additional self-learning and not much of a reflection of what's taught in lectures, which is good and bad at the same time. The good thing is we get to learn a lot more; the bad thing is it really takes a lot of time if you try to understand everything.
+
+        Some of my personal tips:
+
+        - Always start by reading the relevant content in OSTEP and other online resources before talking to AI.
+        - AI will most likely throw a lot of concepts at you at once without building up the prerequisites one at a time; be careful using it so you don't run into another tutorial loop.
+        - Knowing when to skip the details is important. The big picture of how user space interacts with kernel space is vital, but probably not much of the source code, since it differs and is usually quite dense.
+    - code: "PHYSICS 202"
+      name: "General Physics"
+      id: physics202
+      review: |
+        This is an intro calculus-based E&M physics class that can be satisfied with AP Physics C, which I unfortunately didn't take. Since it's introductory, the class spans a wide range of topics, and the weekly lab takes some extra time. The good thing is that all the labs were self-contained, so I always finished everything for the lab within lab time. It just takes some effort to organize all the content and connect the different dots with only a conceptual understanding. A lot of concepts were introduced without derivations, so a lot of the time you kind of just have to know a thing exists.
+    - code: "ECE 270"
+      name: "Circuits Laboratory I"
+      id: ece270
+      review: |
+        Before taking it, I thought this would be a straightforward circuits lab to go along with ECE 230, but it turned out to be quite involved if you actually work through all the labs yourself. The class is made up of two parts: biweekly labs and a final bench exam, which is a timed, in-person lab. The final bench exam is 40% of your final grade, and I messed it up. In general, some concepts used in the lab weren't covered in ECE 230, such as comparators and frequency filters using op-amps, and I kind of just followed the lab manual to finish each lab without understanding very well how it worked. I think that's why I didn't do well on the final bench exam.

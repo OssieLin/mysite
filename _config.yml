@@ -1,0 +1,15 @@
+title: Osmond Lin
+description: My site
+url: ""
+baseurl: ""
+
+markdown: kramdown
+permalink: /blog/:year/:month/:day/:title/
+
+future: true
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+
