@@ -38,7 +38,7 @@ body {
 
 /* ── Layout ─────────────────────────────────────────────── */
 .container {
-  max-width: 680px;
+  max-width: 720px;
   margin: 0 auto;
   padding: 4rem 1.5rem 3rem;
   min-height: 100vh;
@@ -53,20 +53,35 @@ main {
 /* ── Navigation ─────────────────────────────────────────── */
 .site-nav {
   display: flex;
-  gap: 1.5rem;
-  margin-bottom: 3.5rem;
+  gap: 2rem;
+  margin-bottom: 3rem;
   font-size: 0.95rem;
 }
 
 .site-nav a {
   color: var(--muted);
-  text-decoration: none;
+  text-decoration: underline;
+  text-decoration-color: transparent;
 }
 
-.site-nav a:hover,
 .site-nav a.active {
   color: var(--text);
 }
+
+.site-nav a:hover {
+  color: var(--text);
+  text-decoration-color: currentColor;
+}
+
+/* Divider under each page's title (name on Home, "Blog", "Projects", post title) */
+main > h1:first-child,
+.post-header {
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--rule);
+  margin-bottom: 1.5rem;
+}
+
+.post-header h1 { margin-bottom: 0.25rem; }
 
 /* ── Typography ─────────────────────────────────────────── */
 h1, h2, h3, h4 {
@@ -164,15 +179,23 @@ th, td {
 /* ── Home page ──────────────────────────────────────────── */
 .label { margin-bottom: 0.4rem; }
 
-.contact {
-  margin-top: 2.5rem;
-  color: var(--muted);
-  font-size: 0.95rem;
+.social {
+  display: flex;
+  gap: 1.25rem;
+  margin-top: 2rem;
 }
 
-.contact .sep {
-  margin: 0 0.5rem;
-  color: var(--faint);
+.social a {
+  color: var(--muted);
+  display: inline-flex;
+  transition: color 0.15s ease;
+}
+
+.social a:hover { color: var(--text); }
+
+.social svg {
+  width: 20px;
+  height: 20px;
 }
 
 .hero { margin-bottom: 2.5rem; }
@@ -264,9 +287,6 @@ section h2 { margin-top: 0; }
   min-width: 5.5rem;
 }
 
-.post-header { margin-bottom: 2rem; }
-.post-header h1 { margin-bottom: 0.25rem; }
-
 .post-meta {
   color: var(--muted);
   font-size: 0.9rem;
@@ -279,8 +299,7 @@ section h2 { margin-top: 0; }
   align-items: flex-start;
   gap: 0.5rem;
   margin-bottom: 2.5rem;
-  padding: 1rem 0;
-  border-top: 1px solid var(--rule);
+  padding: 0.5rem 0 1rem;
   border-bottom: 1px solid var(--rule);
 }
 
@@ -351,42 +370,36 @@ section h2 { margin-top: 0; }
   border-bottom: 1px solid var(--rule);
 }
 
-.course-card {
-  display: flex;
-  gap: 1.5rem;
-  margin: 1.75rem 0;
-  align-items: flex-start;
-}
+.course-card { margin: 2rem 0 2.5rem; }
 
-.course-card-img {
-  flex: 0 0 40%;
-  border-radius: 6px;
-  overflow: hidden;
-  background: var(--surface);
-  min-height: 140px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.course-card-img img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-}
-
-.course-card-body { flex: 1; }
-
-.course-card-body h2 {
-  margin-top: 0;
+/* Title, then the image at its natural shape, then the review */
+.course-card h3 {
+  margin: 0 0 0.9rem;
   font-size: 1.05rem;
 }
 
-.img-placeholder {
-  color: var(--faint);
-  font-size: 0.9rem;
+.course-card-img {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  margin-bottom: 1.1rem;
 }
+
+/* Never upscale (keeps small images sharp) and never crop.
+   Tall figures are capped in height and keep their proportions. */
+.course-card-img img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 520px;
+  border-radius: 6px;
+  transition: opacity 0.15s ease;
+}
+
+.course-card-img:hover img { opacity: 0.85; }
+
+.course-card-body > :last-child { margin-bottom: 0; }
 
 /* ── Footer ─────────────────────────────────────────────── */
 .site-footer {
@@ -412,10 +425,5 @@ section h2 { margin-top: 0; }
     gap: 0;
   }
 
-  .course-card { flex-direction: column; }
-
-  .course-card-img {
-    flex: none;
-    width: 100%;
-  }
+  .course-card-img img { max-height: 420px; }
 }

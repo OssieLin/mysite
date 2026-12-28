@@ -69,13 +69,13 @@ date: 2026-02-01
 <h2 class="semester-heading" id="{{ sem.id }}">{{ sem.semester }}</h2>
 {%- for c in sem.courses %}{% if c.review %}
 <div class="course-card" id="{{ c.id }}">
+  <h3>{{ c.code }} — {{ c.name }}</h3>
   {%- if c.image %}
-  <div class="course-card-img">
-    <img src="{{ c.image | relative_url }}" alt="{{ c.code }}">
-  </div>
+  <a class="course-card-img" href="{{ c.image | relative_url }}" title="View full image">
+    <img src="{{ c.image | relative_url }}" alt="{{ c.code }}" loading="lazy">
+  </a>
   {%- endif %}
   <div class="course-card-body">
-    <h3>{{ c.code }} — {{ c.name }}</h3>
     {{ c.review | markdownify }}
   </div>
 </div>
